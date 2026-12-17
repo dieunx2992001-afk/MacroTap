@@ -1,0 +1,15 @@
+# Trien khai may chu len Render.com (goi Free) bang 1 lan bam "Blueprint"
+services:
+  - type: web
+    name: remoteview
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: CF_TURN_KEY_ID
+        sync: false
+      - key: CF_TURN_API_TOKEN
+        sync: false
