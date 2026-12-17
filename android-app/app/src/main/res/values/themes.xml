@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RemoteView" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#2F8CFF</item>
+        <item name="colorAccent">#2F8CFF</item>
+        <item name="android:statusBarColor">#0F1720</item>
+        <item name="android:navigationBarColor">#0F1720</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <style name="Theme.RemoteView.Fullscreen">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <color name="bg">#0F1720</color>
+    <color name="card">#18222E</color>
+    <color name="text">#E8EEF5</color>
+    <color name="muted">#8A9BB0</color>
+    <color name="accent">#2F8CFF</color>
+    <color name="danger">#FF5A64</color>
+    <color name="ok">#34D399</color>
+    <color name="track">#3B8DFF</color>
+</resources>

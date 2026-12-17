@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RemoteView</string>
+    <string name="accessibility_label">RemoteView – điều khiển từ xa</string>
+    <string name="accessibility_desc">Cho phép người bạn đã chấp nhận kết nối chạm, vuốt và bấm Quay lại/Màn hình chính trên điện thoại này. Chỉ hoạt động khi bạn đang bật chia sẻ trong app RemoteView và đã bấm Chấp nhận.</string>
+</resources>

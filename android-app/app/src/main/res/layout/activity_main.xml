@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="28dp">
+
+        <!-- Thanh dau -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp">
+
+            <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@drawable/ic_app" />
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="10dp" android:text="@string/app_name"
+                android:textColor="@color/text" android:textSize="21sp" android:fontFamily="sans-serif-medium" />
+
+            <LinearLayout android:id="@+id/pillOnline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="10dp" android:paddingEnd="13dp" android:paddingVertical="6dp">
+                <View android:id="@+id/dotOnline" android:layout_width="8dp" android:layout_height="8dp"
+                    android:background="@drawable/dot" android:backgroundTint="#FBBF24" android:layout_marginEnd="7dp" />
+                <TextView android:id="@+id/txtOnline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Chưa bật" android:textColor="@color/muted" android:textSize="12.5sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ===== THE 1: Cho phep dieu khien ===== -->
+        <LinearLayout style="@style/Card">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:padding="9dp"
+                    android:background="@drawable/bg_badge" android:src="@drawable/ic_in" android:layout_marginEnd="12dp" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView style="@style/H" android:text="Cho phép điều khiển" />
+                    <TextView style="@style/Sub" android:text="Chia sẻ ID và mật khẩu cho người hỗ trợ" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Danh sach 3 buoc -->
+            <LinearLayout android:id="@+id/step1" style="@style/Step">
+                <TextView android:id="@+id/num1" style="@style/StepNum" android:text="1" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:id="@+id/step1title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Bật quyền Trợ năng" android:textColor="@color/text" android:textSize="14.5sp" android:fontFamily="sans-serif-medium" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Để máy kia chạm, vuốt được" android:textColor="@color/muted" android:textSize="12sp" />
+                </LinearLayout>
+                <ImageView android:id="@+id/chk1" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/step2" style="@style/Step">
+                <TextView android:id="@+id/num2" style="@style/StepNum" android:text="2" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Tắt tối ưu pin" android:textColor="@color/text" android:textSize="14.5sp" android:fontFamily="sans-serif-medium" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Honor hay tắt app chạy nền" android:textColor="@color/muted" android:textSize="12sp" />
+                </LinearLayout>
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/step3" style="@style/Step" android:layout_marginBottom="4dp">
+                <TextView android:id="@+id/num3" style="@style/StepNum" android:text="3" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:id="@+id/step3title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Bật chia sẻ màn hình" android:textColor="@color/text" android:textSize="14.5sp" android:fontFamily="sans-serif-medium" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Chọn Toàn bộ màn hình" android:textColor="@color/muted" android:textSize="12sp" />
+                </LinearLayout>
+                <ImageView android:id="@+id/chk3" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_chevron" />
+            </LinearLayout>
+
+            <!-- Khu ID/mat khau (hien khi dang chia se) -->
+            <LinearLayout android:id="@+id/boxId" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:layout_marginTop="8dp" android:visibility="gone">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_well" android:orientation="vertical" android:padding="14dp" android:layout_marginBottom="10dp">
+                    <TextView style="@style/Lbl" android:text="ID CỦA BẠN" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                        <TextView android:id="@+id/txtId" style="@style/Big" android:text="— — —" />
+                        <ImageButton android:id="@+id/copyId" style="@style/IconBtn" android:src="@drawable/ic_copy" android:contentDescription="Sao chép ID" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_well" android:orientation="vertical" android:padding="14dp">
+                    <TextView style="@style/Lbl" android:text="MẬT KHẨU" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                        <TextView android:id="@+id/txtPw" style="@style/Big" android:textColor="#B9D4FF" android:text="——" />
+                        <ImageButton android:id="@+id/copyPw" style="@style/IconBtn" android:src="@drawable/ic_copy" android:contentDescription="Sao chép mật khẩu" />
+                        <ImageButton android:id="@+id/btnNewPw" style="@style/IconBtn" android:src="@drawable/ic_refresh" android:contentDescription="Đổi mật khẩu" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Chuyen doi: vao thang khong can bam -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_well" android:gravity="center_vertical" android:orientation="horizontal"
+                    android:padding="14dp" android:layout_marginTop="10dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Vào thẳng, không cần bấm" android:textColor="@color/text" android:textSize="14sp" android:fontFamily="sans-serif-medium" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Chỉ bật khi đây là máy của bạn" android:textColor="@color/muted" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/swAuto"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:thumbTint="#FFFFFF" app:trackTint="@color/track" xmlns:app="http://schemas.android.com/apk/res-auto" />
+                </LinearLayout>
+
+                <!-- Trang thai phien -->
+                <LinearLayout android:id="@+id/sessionBar" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_session" android:gravity="center_vertical" android:orientation="horizontal"
+                    android:padding="12dp" android:layout_marginTop="10dp" android:visibility="gone">
+                    <View android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/dot"
+                        android:backgroundTint="@color/danger" android:layout_marginEnd="10dp" />
+                    <TextView android:id="@+id/txtSession" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:textColor="#FFB3B8" android:textSize="13sp" android:text="Đang bị điều khiển" />
+                    <Button android:id="@+id/btnKick" android:layout_width="wrap_content" android:layout_height="40dp"
+                        android:background="@drawable/btn_danger" android:text="Ngắt" android:textColor="#FFFFFF"
+                        android:textAllCaps="false" android:paddingHorizontal="18dp" android:stateListAnimator="@null" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button android:id="@+id/btnShare" style="@style/BtnPrimary" android:layout_marginTop="12dp" android:text="Bật chia sẻ màn hình" />
+        </LinearLayout>
+
+        <Space android:layout_width="match_parent" android:layout_height="14dp" />
+
+        <!-- ===== THE 2: Dieu khien may khac ===== -->
+        <LinearLayout style="@style/Card">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:padding="9dp"
+                    android:background="@drawable/bg_badge" android:backgroundTint="#14233B" android:src="@drawable/ic_out" android:layout_marginEnd="12dp" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView style="@style/H" android:text="Điều khiển máy khác" />
+                    <TextView style="@style/Sub" android:text="Máy tính Windows hoặc Android khác" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView style="@style/Lbl" android:text="ID ĐỐI TÁC" />
+            <EditText android:id="@+id/edtPeerId" style="@style/Input" android:hint="000 000 000"
+                android:inputType="number" android:maxLength="11" android:textAlignment="center"
+                android:fontFamily="monospace" android:textSize="22sp" android:letterSpacing="0.1" />
+            <TextView style="@style/Lbl" android:text="MẬT KHẨU" />
+            <EditText android:id="@+id/edtPeerPw" style="@style/Input" android:hint="Mật khẩu trên máy kia"
+                android:inputType="textVisiblePassword" />
+            <Button android:id="@+id/btnConnect" style="@style/BtnPrimary" android:layout_marginTop="4dp" android:text="Kết nối" />
+        </LinearLayout>
+
+        <Space android:layout_width="match_parent" android:layout_height="14dp" />
+
+        <!-- May chu -->
+        <TextView style="@style/Lbl" android:text="ĐỊA CHỈ MÁY CHỦ" android:layout_marginStart="4dp" />
+        <EditText android:id="@+id/edtServer" style="@style/Input" android:hint="https://remoteview-xxxx.onrender.com"
+            android:inputType="textUri" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
